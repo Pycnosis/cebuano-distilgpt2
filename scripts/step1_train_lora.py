@@ -1,7 +1,7 @@
 """Step 1B: LoRA Fine-Tuning of DistilGPT2 on Cebuano & Before/After Diagnostic.
 
 Loads the prepared Cebuano corpus (data/cebuano_corpus_train.txt & val.txt),
-attaches LoRA adapters (r=16, alpha=32) to DistilGPT2's attention projection
+attaches LoRA adapters (r=32, alpha=64) to DistilGPT2's attention projection
 layers (c_attn, c_proj), trains with a causal LM objective, plots the training
 and validation loss curve, saves the LoRA adapter checkpoint, and compares
 before-vs-after perplexity, tokenizer behavior, and text generations.
