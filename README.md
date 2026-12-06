@@ -55,7 +55,6 @@ cebuano-distilgpt2/
     ├── step2a_decoding_strategies_writeup.md# Step 2A decoding strategies analysis
     ├── step2b_kvcache_and_moe_writeup.md    # Step 2B KV-cache O(T^2) vs O(T) & MoE trade-off writeup
     ├── canva_defense_deck_copy.md           # Canva 7-slide IPO + evidence deck copy & speaker notes
-    ├── defense_study_guide.md               # Team defense study guide & 1-on-1 spot-check Q&A bank
     └── final_report.md                      # Master consolidated project report (Steps 0–2)
 ```
 
