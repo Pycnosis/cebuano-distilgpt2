@@ -4,7 +4,7 @@
 **Group 5:** Lej (`@lejxz`), Nico (`@Pycnosis`), Joshua (`@JoshyEyeBa11`)  
 **Defense Slot:** Tomorrow, **Dec 7 at 12:00 nn** (Microsoft Teams; join at **11:50 am**)  
 **Repository:** [https://github.com/Pycnosis/cebuano-distilgpt2](https://github.com/Pycnosis/cebuano-distilgpt2)  
-**Canva Deck:** [https://canva.link/aqte5uvuy8m2pqk](https://canva.link/aqte5uvuy8m2pqk) (`DAHc8PMELDY`)
+**Canva Deck:** [https://canva.link/jffazoixhbg7hd1](https://canva.link/jffazoixhbg7hd1)
 
 ---
 

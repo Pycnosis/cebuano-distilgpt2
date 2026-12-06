@@ -13,7 +13,7 @@ Finals Project — Adapting pretrained `distilgpt2` (82M parameters) to Cebuano 
 ## Project Deliverables & Links
 
 - **Repository:** [https://github.com/Pycnosis/cebuano-distilgpt2](https://github.com/Pycnosis/cebuano-distilgpt2)
-- **Canva Presentation Deck:** [Teaching DistilGPT2 Cebuano (Steps 0–2)](https://canva.link/aqte5uvuy8m2pqk) *(set Share → "Anyone with the link can view" before defense)*
+- **Canva Presentation Deck:** [Teaching DistilGPT2 Cebuano (Steps 0–2)](https://canva.link/jffazoixhbg7hd1)
 - **Course Instructor Invitation:** `evm@usjr.edu.ph`
 
 ## Project Structure
