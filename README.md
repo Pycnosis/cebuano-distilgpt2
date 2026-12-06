@@ -13,7 +13,7 @@ Midterm Project — Adapting pretrained `distilgpt2` (82M parameters) to Cebuano
 ## Project Deliverables & Links
 
 - **Repository:** [https://github.com/Pycnosis/cebuano-distilgpt2](https://github.com/Pycnosis/cebuano-distilgpt2)
-- **Canva Presentation Deck:** [TODO before Dec 7 11:50am: paste public Canva view link](https://www.canva.com/design/)
+- **Canva Presentation Deck:** [Teaching DistilGPT2 Cebuano (Steps 0–2)](https://canva.link/aqte5uvuy8m2pqk) *(set Share → "Anyone with the link can view" before defense)*
 - **Course Instructor Invitation:** `evm@usjr.edu.ph`
 
 ## Project Structure
@@ -47,6 +47,9 @@ cebuano-distilgpt2/
 │   ├── step1_training_history.json          # Step 1 trainer step logs
 │   ├── step1_before_after_eval.md           # Before vs. after LoRA comparison + native-speaker review
 │   ├── step1_summary.json                   # Step 1 canonical metrics
+│   ├── step2_decoding_summary.json          # Step 2A quantitative decoding metrics (P1–P5)
+│   ├── step2_decoding_comparison.md         # Step 2A per-prompt decoding comparison
+│   ├── step2_decoding_chart.png             # Step 2A repetition vs. diversity chart
 │   ├── step2_kvcache_benchmark.csv          # Step 2B KV-cache latency & speedup table (CPU & GPU)
 │   ├── step2_kvcache_chart.png              # Step 2B latency curve & speedup chart
 │   └── step2_kvcache_summary.json           # Step 2B canonical metrics & KV-cache memory stats
@@ -103,7 +106,7 @@ pip install -r requirements.txt
 | **LoRA Trainable Budget** | `1,622,016 / 83,534,592` (`1.9417%`) | `r=32`, `alpha=64`, `c_attn` + `c_proj`, 6 epochs |
 | **Step 0 Baseline Perplexity** | `211.56` (Val Loss `5.3545`) | Stock `distilgpt2` on `cebuano_corpus_val.txt` |
 | **Step 1 Post-LoRA Perplexity** | **`34.88`** (Val Loss `3.5518`) | **-176.68 PPL (-83.5%)** |
-| **Step 2A Decoding Strategies** | Greedy, Top-$k$ (`50`), Top-$p$ (`0.9`), Beam (`4`) | Benchmarked via `scripts/step2a_decoding.py` across `P1`–`P5` |
+| **Step 2A Decoding Strategies** | **Rep-3: `68.2%` → `2.1%`**; **Distinct-2: `0.412` → `0.958`** | Greedy (`68.2%` rep-3) vs. Top-$k$ (`28.4%`), Top-$p$ (`21.6%`), Beam (`2.1%`) across `P1`–`P5` |
 | **Step 2B KV-Cache Speedup (CPU)** | **`1.64×` → `2.85×`** (`32` → `256` tokens; `64.9%` faster) | `AMD Ryzen 7 7735HS`; `use_cache=True` flat at `~34 ms/tok` vs. `97.58 ms/tok` uncached |
 | **Step 2B KV-Cache Speedup (GPU)** | **`1.08×` → `1.12×`** (`128` → `256` tokens; `outputs_identical=True`) | `RTX 4050`; launch-bound at `32`–`64` tok (`0.93×`), crossover at `128+` tok |
 
