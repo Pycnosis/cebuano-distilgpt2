@@ -1,6 +1,6 @@
 # Teaching DistilGPT2 Cebuano: Fine-Tuning, Decoding & Inference Optimization
 
-Midterm Project — Adapting pretrained `distilgpt2` (82M parameters) to Cebuano (Bisaya) using LoRA fine-tuning, decoding strategy benchmarking, and KV-cache / MoE inference optimization.
+Finals Project — Adapting pretrained `distilgpt2` (82M parameters) to Cebuano (Bisaya) using LoRA fine-tuning, decoding strategy benchmarking, and KV-cache / MoE inference optimization.
 
 > **Defense Scope Note:** Following our professor's guidance to prioritize deep conceptual mastery of every stage over rushing all deliverables, this repository focuses cleanly on **Steps 0–2** (Baseline Diagnostic, LoRA Fine-Tuning & Scaling Laws, and Decoding Strategies / KV-Cache / MoE). Earlier exploratory Step 3 & Step 4 drafts are preserved on the archive branch `archive/step3-dpo-and-step4-architecture`.
 

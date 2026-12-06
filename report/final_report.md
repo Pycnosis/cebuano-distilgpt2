@@ -1,6 +1,6 @@
 # Teaching DistilGPT2 Cebuano: Fine-Tuning, Decoding & Inference Optimization
 
-**Master Project Final Report — Midterm Examination (Steps 0–2)**  
+**Master Project Final Report — Finals Project (Steps 0–2)**  
 **Course:** Natural Language Processing (NLP)  
 **Authors:** Lej (`@lejxz`), Nico (`@Pycnosis`), Joshua (`@JoshyEyeBa11`)  
 **Repository:** [https://github.com/Pycnosis/cebuano-distilgpt2](https://github.com/Pycnosis/cebuano-distilgpt2)  
@@ -169,7 +169,7 @@ Sparse MoE models (Shazeer et al., 2017; Fedus et al., 2022; Jiang et al., 2024)
 1. **Text Continuation vs. Question-Answering:** Because our corpus consists of news (`CebuaNER`) and literary/school prose (`cebuano-readability`) rather than instruction–response pairs, the model acts as a **Cebuano text continuation engine** rather than an interactive assistant.
 2. **Corpus Size & Register Skew:** News articles account for `4,258` of `4,608` documents (`371,628` of `535,319` BPE tokens), explaining why school prompts like `P5` occasionally drift toward news attribution under greedy decoding.
 3. **Tokenizer Fertility Bottleneck:** Freezing GPT-2's BPE table preserves `4.250` tokens/word on Cebuano, effectively reducing `distilgpt2`'s `1,024`-token window to $\approx 241$ Cebuano words.
-4. **Future Work:** Natural next steps beyond this midterm scope include supervised instruction fine-tuning (SFT), Direct Preference Optimization (DPO) to suppress residual repetition/code-switching, and evaluating relative positional encodings (RoPE/ALiBi) or Cebuano-adapted tokenizers.
+4. **Future Work:** Natural next steps beyond this finals project scope include supervised instruction fine-tuning (SFT), Direct Preference Optimization (DPO) to suppress residual repetition/code-switching, and evaluating relative positional encodings (RoPE/ALiBi) or Cebuano-adapted tokenizers.
 
 ---
 

@@ -1,6 +1,6 @@
 # Canva Oral Defense Deck Blueprint & Speaker Notes (12 Slides, Steps 0–2)
 
-**Course:** Natural Language Processing (NLP) — Midterm Oral Defense  
+**Course:** Natural Language Processing (NLP) — Finals Oral Defense  
 **Group 5:** Lej (`@lejxz`), Nico (`@Pycnosis`), Joshua (`@JoshyEyeBa11`)  
 **Defense Slot:** Tomorrow, **Dec 7 at 12:00 nn** (Microsoft Teams; join at **11:50 am**)  
 **Repository:** [https://github.com/Pycnosis/cebuano-distilgpt2](https://github.com/Pycnosis/cebuano-distilgpt2)  
@@ -30,7 +30,7 @@
 
 ## 12-Slide Structure (Matches Generated Canva Presentation)
 
-1. **Slide 1 — Title (`Lej`):** *Teaching DistilGPT2 Cebuano: Fine-Tuning, Decoding & Inference Optimization* — Group 5 (Lej, Nico, Joshua), NLP Midterm Oral Defense (Steps 0–2), Dec 7, 2026.
+1. **Slide 1 — Title (`Lej`):** *Teaching DistilGPT2 Cebuano: Fine-Tuning, Decoding & Inference Optimization* — Group 5 (Lej, Nico, Joshua), NLP Finals Project Oral Defense (Steps 0–2), Dec 7, 2026.
 2. **Slide 2 — The Big Picture: What vs. How (`Lej`):** Left = *"Conceptual Framework = WHAT we build and why"*; Right = *"Methodology = HOW we build and test it"*; Bottom = *"Every WHAT has a HOW."*
 3. **Slide 3 — Conceptual Framework: IPO Diagram (`Lej`):** 3 columns (**Purple Input**, **Teal Process**, **Coral Output**) + Feedback arrow underneath.
 4. **Slide 4 — Why This Framework: Justification (`Lej`):** 3 cited bullets (IPO modeling; Chinchilla `1.64B` vs. LoRA `1.94%` — Hoffmann 2022, Hu 2022; Neural text degeneration & KV-cache $O(T)$ — Holtzman 2020, Pope 2023).
